@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Stopwatch — Dark Green</title>
+
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="top">
+      <h1>Stopwatch</h1>
+      <p class="subtitle">Track your time with precision</p>
+    </header>
+
+    <main class="card" role="application" aria-label="Stopwatch">
+      <section class="display-area">
+        <div id="time" class="time" aria-live="polite">00 : 00 : 00 . 00</div>
+      </section>
+
+      <section class="controls" role="toolbar" aria-label="Stopwatch controls">
+        <button id="startBtn" class="btn btn-primary" aria-pressed="false">
+          <span class="icon">⏸</span>
+          <span class="label">Start</span>
+        </button>
+
+        <button id="lapBtn" class="btn btn-outline">
+          <span class="icon">⏱</span>
+          <span class="label">Lap</span>
+        </button>
+
+        <button id="resetBtn" class="btn btn-muted">
+          <span class="icon">↺</span>
+          <span class="label">Reset</span>
+        </button>
+      </section>
+    </main>
+
+    <section class="laps-card">
+      <h2>Lap Times</h2>
+      <ul id="laps" class="laps"></ul>
+    </section>
+
+    <footer class="hint">Space = Start / Pause • L = Lap • R = Reset</footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
